@@ -2,6 +2,15 @@
 
 A Python + Streamlit dashboard for Gold (XAU/USD) and Bitcoin (BTC/USD), with twice-daily scheduled reports.
 
+
+
+## Dashboard Demonstration
+
+Watch the Gold & Bitcoin Market Intelligence Platform in action.
+
+[![Watch Dashboard Demonstration](https://youtu.be/9r6BytUkhzo)]
+
+
 ## Features
 
 - BTC spot price and 24-hour market statistics from CoinGecko, with Yahoo Finance fallback.
