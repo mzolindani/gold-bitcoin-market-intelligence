@@ -1,0 +1,30 @@
+﻿# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Database files and backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite-*
+backup/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs and operating system files
+*.log
+.DS_Store
+Thumbs.db
